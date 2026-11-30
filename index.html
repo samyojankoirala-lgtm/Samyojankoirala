@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samyojan Koirala | Personal CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #263247;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 10%;
+            gap: 50px;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text .intro {
+            color: #38bdf8;
+            font-size: 16px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #7dd3fc;
+            transform: translateY(-3px);
+        }
+
+        .profile {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #38bdf8, #6366f1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            font-weight: bold;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 0 50px rgba(56, 189, 248, 0.15);
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: white;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .section-title span {
+            color: #38bdf8;
+        }
+
+        .about {
+            background: #172033;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 17px;
+        }
+
+        .about-content p {
+            margin-bottom: 15px;
+        }
+
+        .education-card {
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            background: #172033;
+            border: 1px solid #263247;
+            border-radius: 12px;
+        }
+
+        .education-card h3 {
+            color: #38bdf8;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: #94a3b8;
+        }
+
+        .skills {
+            background: #172033;
+        }
+
+        .skill-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #0f172a;
+            border: 1px solid #263247;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .skill-card h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .interests {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .interest {
+            padding: 12px 22px;
+            background: #172033;
+            border: 1px solid #263247;
+            border-radius: 30px;
+            color: #cbd5e1;
+        }
+
+        .contact {
+            background: #172033;
+            text-align: center;
+        }
+
+        .contact p {
+            color: #94a3b8;
+            margin: 12px 0;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        @media (max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 60px 7%;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .profile {
+                width: 180px;
+                height: 180px;
+                font-size: 65px;
+            }
+
+            .skill-container {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SK.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <div class="hero" id="home">
+
+        <div class="hero-text">
+            <div class="intro">HELLO, I'M</div>
+
+            <h1>Samyojan <span>Koirala</span></h1>
+
+            <p>
+                A student, technology enthusiast, and curious learner
+                who enjoys exploring new ideas, developing skills,
+                and turning creativity into something meaningful.
+            </p>
+
+            <a href="#about" class="btn">Discover More</a>
+        </div>
+
+        <div class="profile">
+            SK
+        </div>
+
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                Hey! I'm Samyojan Koirala, currently studying at
+                Global School of Science. I'm someone who enjoys
+                learning new things, exploring technology, and
+                understanding how things work.
+            </p>
+
+            <p>
+                I believe learning doesn't stop in the classroom.
+                Whether it's discovering something new, solving a
+                challenging problem, or working on a creative idea,
+                I enjoy experiences that help me grow.
+            </p>
+
+            <p>
+                I'm always looking forward to improving myself,
+                gaining new experiences, and building a future
+                where I can use my knowledge to create something useful.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>Global School of Science</h3>
+
+            <p>Higher Secondary Education (+2)</p>
+
+            <p>Science Stream</p>
+
+            <p>
+                Currently pursuing my studies with an interest
+                in science, computer technology, and learning.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skill-container">
+
+            <div class="skill-card">
+                <h3>Technology</h3>
+                <p>
+                    Interested in computers, software,
+                    and exploring new technologies.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>
+                    Enjoy understanding challenges,
+                    thinking logically, and finding solutions.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Creativity</h3>
+                <p>
+                    Enjoy exploring ideas and finding
+                    new ways to express them.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests">
+
+        <h2 class="section-title">My <span>Interests</span></h2>
+
+        <div class="interests">
+            <div class="interest">Technology</div>
+            <div class="interest">Artificial Intelligence</div>
+            <div class="interest">Learning New Skills</div>
+            <div class="interest">Problem Solving</div>
+            <div class="interest">Music</div>
+            <div class="interest">Exploring New Ideas</div>
+            <div class="interest">Personal Growth</div>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+
+        <p>
+            Email:
+            <a href="mailto:samyojankoirala@gmail.com">
+                samyojankoirala@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:981018100">
+                981018100
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/samyojankoirala/"
+               target="_blank">
+                @samyojankoirala
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Samyojan Koirala. All rights reserved.</p>
+        <p>Designed with curiosity and creativity.</p>
+    </footer>
+
+</body>
+</html>
